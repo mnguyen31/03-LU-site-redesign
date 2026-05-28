@@ -4,7 +4,7 @@
 body {
   color: rgb(100, 85, 67);
   text-align: center;
-  background-color: bisque;
+  background-color: rgb(255, 242, 225);
   font-family: "Raleway", "Arial", sans-serif;
 }
 
@@ -149,7 +149,7 @@ img[alt="Roses"] {
 
 /* Testimonials Section */
 .testimonials {
-  background-color: rgba(255, 192, 203, 0.2);
+  background-color: rgba(193, 104, 119, 0.463);
   padding: 40px 20px;
   margin: 40px 0;
 }
